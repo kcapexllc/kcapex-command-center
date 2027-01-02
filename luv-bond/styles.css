@@ -317,3 +317,8 @@ footer .tag{margin-bottom:28px}
 .line+.note{text-align:center;margin-top:24px}
 .line li{position:relative}
 .fam{position:absolute;top:34px;right:28px;padding:8px 14px;border-radius:999px;background:var(--pink);font:600 13px/1 var(--body)}
+.pic{height:190px;margin:-8px -8px 20px;border-radius:16px;background:var(--mist);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic img{height:88%;width:auto;mix-blend-mode:multiply}
+.pic.none{flex-direction:column;gap:12px;color:var(--soft)}
+.pic.none i{width:64px;height:64px;border-radius:50%}
+.fam{top:auto;bottom:auto;margin-top:6px}

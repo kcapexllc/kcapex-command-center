@@ -303,3 +303,8 @@ footer svg:not(.arr){width:56px;height:auto;color:#fff;flex:none}
 }
 @media (max-width:600px){.explore .wrap{grid-template-columns:1fr}.explore .n{margin-bottom:28px}}
 [hidden]{display:none!important}
+.reach{display:flex;justify-content:center;gap:14px;margin:0 0 clamp(36px,5vw,56px)}
+.reach a{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.3);transition:background .2s,color .2s}
+.reach a:hover{background:#fff;color:var(--ink)}
+.reach svg{width:24px!important;height:24px!important}
+footer .tag{margin-bottom:28px}

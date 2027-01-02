@@ -14,7 +14,7 @@ document.addEventListener('keydown', (e) => {
 
 // Fade sections in as they scroll into view. Content stays visible if this never runs.
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const items = document.querySelectorAll('.head, .shot, .line li, .banner, .grid article, .band .panel, .portrait, .story .wrap > div, .stylists .panel, details, .contact .panel, .facts .wrap > div');
+  const items = document.querySelectorAll('.explore a, .head, .shot, .line li, .banner, .grid article, .band .panel, .portrait, .story .wrap > div, .stylists .panel, details, .contact .panel, .facts .wrap > div');
   items.forEach((el) => el.classList.add('reveal'));
   document.documentElement.classList.add('js');
   const io = new IntersectionObserver((entries) => {

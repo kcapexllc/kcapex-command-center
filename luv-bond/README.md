@@ -1,11 +1,10 @@
 # Luv Bond website
 
-Plain HTML and CSS, no build step. Open `index.html` to view it.
+Plain HTML, CSS and JavaScript. No build step.
 
-- `index.html`: the page. `styles.css`: the look. `site.js`: the phone menu.
+- `index.html`, `shop.html`, `story.html`, `stylists.html`, `contact.html`: the five pages. The header and footer are repeated in each, so change them in all five.
 - `thanks.html`: shown after a form is sent.
-- `img/`: logo, product photo, founder photo, elephant icon.
+- `styles.css`: all styling. `site.js`: menu and scroll-in motion.
+- `shop.js`: cart and checkout. Set each product's `price` and the payment accounts in `CONFIG` at the top. Until a product has a price it shows "Price coming soon" and the cart stays hidden.
 
-To host on Netlify, set the site's base directory to `luv-bond`. The two forms
-(`launch-list` and `wholesale`) use Netlify Forms, so turn on form detection
-in the site's Forms settings before the first deploy.
+Hosting: Netlify, base directory `luv-bond`. Turn on form detection for the `launch-list`, `wholesale` and `orders` forms.

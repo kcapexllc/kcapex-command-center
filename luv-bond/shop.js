@@ -25,13 +25,16 @@ const CONFIG = {
   shipFlat: null,    // flat shipping in dollars, e.g. 6. null = "confirmed by email"
   shipFreeOver: null // free shipping at this subtotal, e.g. 50. null = never
 };
-const GLUE_COLORS = ['Blue', 'Red', 'Yellow']; // more colors coming soon
-const THREAD_COLORS = ['Blue', 'Red', 'Yellow']; // 13 colors coming soon
+// One listing per color. More glue and thread colors are coming soon.
 const PRODUCTS = [
-  { id: 'glue', name: 'Colored Hair Bonding Glue', price: 6.99, options: GLUE_COLORS },
+  { id: 'glue-blue', name: 'Blue Hair Bonding Glue', price: 6.99 },
+  { id: 'glue-red', name: 'Red Hair Bonding Glue', price: 6.99 },
+  { id: 'glue-yellow', name: 'Yellow Hair Bonding Glue', price: 6.99 },
+  { id: 'thread-blue', name: 'Blue Hair Sewing Thread', price: 3.99 },
+  { id: 'thread-red', name: 'Red Hair Sewing Thread', price: 3.99 },
+  { id: 'thread-yellow', name: 'Yellow Hair Sewing Thread', price: 3.99 },
   { id: 'bond-remover', name: 'Bonding Oil Remover', price: 10.49 },
   { id: 'color-remover', name: 'Bonding Foam Remover', price: 13.99 },
-  { id: 'thread', name: 'Colorful Hair Sewing Thread', price: 3.99, options: THREAD_COLORS },
   { id: 'conditioner', name: 'Leave-In Conditioner', price: 8.49 }
 ];
 const ORDER_EMAIL = 'info@chibeautypros.com';

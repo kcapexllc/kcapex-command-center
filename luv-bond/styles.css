@@ -79,7 +79,6 @@ section{position:relative;padding:clamp(64px,9vw,120px) 0}
 .shot figcaption{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:999px;padding:8px 14px;font:500 13px/1 var(--body);box-shadow:0 4px 16px rgba(0,0,0,.08)}
 .line{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .line li{grid-column:span 2;border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s,box-shadow .25s,border-color .25s;background:#fff}
-.line li:nth-child(n+4){grid-column:span 3}
 .line li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08);border-color:var(--ink)}
 .line .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font:700 14px/1 var(--display);margin-bottom:44px}
 .line p{color:var(--soft);margin-top:10px;font-size:16px}
@@ -315,3 +314,4 @@ footer .tag{margin-bottom:28px}
 .explore a:hover .arr,.band p{color:var(--pink)}
 .reach a:hover{background:var(--pink)}
 ::selection{background:var(--pink);color:var(--ink)}
+.line+.note{text-align:center;margin-top:24px}

@@ -1,6 +1,6 @@
 :root{
-  --ink:#0b0b0b;--paper:#ffffff;--pink:#fce6ec;--mist:#fdeff3;--line:#e3e3df;--soft:#5c5c58;
-  --mark:#fef1f4;--el-in:#ffffff;
+  --ink:#0b0b0b;--paper:#ffffff;--pink:#fdf0f4;--mist:#fef6f8;--line:#e3e3df;--soft:#5c5c58;
+  --mark:#fef5f7;--el-in:#ffffff;
   --display:"Inter Tight","Helvetica Neue",Arial,sans-serif;
   --body:"Inter","Helvetica Neue",Arial,sans-serif;
   --serif:"Instrument Serif",Georgia,serif;
@@ -118,7 +118,7 @@ section{position:relative;padding:clamp(64px,9vw,120px) 0}
 
 /* stylists */
 .stylists{padding-top:0}
-.stylists .panel{background:var(--mist);--el-in:#fdeff3;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,4vw,64px);align-items:end}
+.stylists .panel{background:var(--mist);--el-in:#fef6f8;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,4vw,64px);align-items:end}
 .stylists ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:10px}
 .stylists li{position:relative;padding-left:34px}
 .stylists li::before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}

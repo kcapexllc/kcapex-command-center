@@ -315,3 +315,5 @@ footer .tag{margin-bottom:28px}
 .reach a:hover{background:var(--pink)}
 ::selection{background:var(--pink);color:var(--ink)}
 .line+.note{text-align:center;margin-top:24px}
+.line li{position:relative}
+.fam{position:absolute;top:34px;right:28px;padding:8px 14px;border-radius:999px;background:var(--pink);font:600 13px/1 var(--body)}

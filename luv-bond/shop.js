@@ -27,15 +27,15 @@ const CONFIG = {
 };
 // One listing per color. More glue and thread colors are coming soon.
 const PRODUCTS = [
-  { id: 'glue-blue', name: 'Blue Hair Bonding Glue', price: 6.99 },
-  { id: 'glue-red', name: 'Red Hair Bonding Glue', price: 6.99 },
-  { id: 'glue-yellow', name: 'Yellow Hair Bonding Glue', price: 6.99 },
-  { id: 'thread-blue', name: 'Blue Hair Sewing Thread', price: 3.99 },
-  { id: 'thread-red', name: 'Red Hair Sewing Thread', price: 3.99 },
-  { id: 'thread-yellow', name: 'Yellow Hair Sewing Thread', price: 3.99 },
-  { id: 'bond-remover', name: 'Bonding Oil Remover', price: 10.49 },
-  { id: 'color-remover', name: 'Bonding Foam Remover', price: 13.99 },
-  { id: 'conditioner', name: 'Leave-In Conditioner', price: 8.49 }
+  { id: 'glue-red', name: 'Luv Redd Bonding Glue', price: 6.99 },
+  { id: 'glue-blue', name: 'Luv Blu Bonding Glue', price: 6.99 },
+  { id: 'glue-yellow', name: 'Luv Yella Bonding Glue', price: 6.99 },
+  { id: 'thread-red', name: 'Luv Redd Sewing Thread', price: 3.99 },
+  { id: 'thread-blue', name: 'Luv Blu Sewing Thread', price: 3.99 },
+  { id: 'thread-yellow', name: 'Luv Yella Sewing Thread', price: 3.99 },
+  { id: 'bond-remover', name: 'Luv Bonding Oil', price: 10.49 },
+  { id: 'color-remover', name: 'Luv Bonding Foam', price: 13.99 },
+  { id: 'conditioner', name: 'Luv Leave-In Conditioner', price: 8.49 }
 ];
 const ORDER_EMAIL = 'info@chibeautypros.com';
 const METHODS = [

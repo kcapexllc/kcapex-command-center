@@ -1,6 +1,6 @@
 :root{
   --ink:#0b0b0b;--paper:#ffffff;--pink:#fce6ec;--mist:#fdeff3;--line:#e3e3df;--soft:#5c5c58;
-  --mark:#fce3ea;--el-in:#ffffff;
+  --mark:#fef1f4;--el-in:#ffffff;
   --display:"Inter Tight","Helvetica Neue",Arial,sans-serif;
   --body:"Inter","Helvetica Neue",Arial,sans-serif;
   --serif:"Instrument Serif",Georgia,serif;
@@ -98,7 +98,7 @@ section{position:relative;padding:clamp(64px,9vw,120px) 0}
 /* black panels */
 .panel{position:relative;overflow:hidden;border-radius:clamp(28px,4vw,48px)}
 .band{padding-bottom:0}
-.band .panel,.contact .panel{background:var(--ink);color:#fff;--el-in:#0b0b0b;--mark:rgba(252,214,225,.13)}
+.band .panel,.contact .panel{background:var(--ink);color:#fff;--el-in:#0b0b0b;--mark:rgba(252,214,225,.09)}
 .band .panel{padding:clamp(56px,8vw,104px) clamp(24px,5vw,72px) 0;text-align:center}
 .band .mark{left:50%;top:50%;transform:translate(-50%,-50%)}
 .band .inner{position:relative;z-index:1}

@@ -26,7 +26,7 @@ const CONFIG = {
   shipFreeOver: null // free shipping at this subtotal, e.g. 50. null = never
 };
 const GLUE_COLORS = ['Blue', 'Red', 'Yellow']; // more colors coming soon
-const THREAD_COLORS = ['Black', 'White', 'Grey', 'Light Brown', 'Hot Red', 'Fire Orange', 'Peachy Pink', 'Light Yellow', 'Canary Yellow', 'Sky Blue', 'Aquatic Blue', 'Light Lilac Purple', 'Lavender Purple'];
+const THREAD_COLORS = ['Blue', 'Red', 'Yellow']; // 13 colors coming soon
 const PRODUCTS = [
   { id: 'glue', name: 'Colored Hair Bonding Glue', price: 6.99, options: GLUE_COLORS },
   { id: 'bond-remover', name: 'Bonding Oil Remover', price: 10.49 },

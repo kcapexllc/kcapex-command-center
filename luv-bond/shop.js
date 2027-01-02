@@ -1,5 +1,5 @@
 // DEMO MODE (remove this block, and set real prices and accounts below, before selling):
-// sample prices, placeholder accounts, nothing is sent or charged.
+// placeholder payment accounts, nothing is sent or charged.
 const realFetch = window.fetch;
 window.fetch = (u, o) => (o && o.method === 'POST') ? Promise.resolve({ ok: true }) : realFetch(u, o);
 document.addEventListener('click', (e) => {
@@ -12,7 +12,7 @@ document.addEventListener('click', (e) => {
 });
 addEventListener('DOMContentLoaded', () => {
   const b = document.createElement('p');
-  b.textContent = 'Demo: sample $12 prices and $6 shipping. No real payment.';
+  b.textContent = 'Checkout preview: online payment is not connected yet.';
   b.style.cssText = 'position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:40;background:#0b0b0b;color:#fff;font:600 13px/1.3 Inter,sans-serif;padding:10px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:92vw;text-align:center';
   document.body.appendChild(b);
 });
@@ -22,16 +22,16 @@ addEventListener('DOMContentLoaded', () => {
 const CONFIG = {
   cardLink: 'https://example.com/your-card-link',      // Stripe or Square payment link (cards, Apple Pay, Google Pay)
   cashapp: 'YOUR-NAME',       // Cash App $cashtag, without the $
-  shipFlat: 6,    // flat shipping in dollars, e.g. 6. null = "confirmed by email"
+  shipFlat: null,    // flat shipping in dollars, e.g. 6. null = "confirmed by email"
   shipFreeOver: null // free shipping at this subtotal, e.g. 50. null = never
 };
-const GLUE_COLORS = ['Red', 'Blue', 'Purple', 'Pink', 'Yellow', 'Green'];
+const GLUE_COLORS = ['Blue', 'Red', 'Yellow']; // more colors coming soon
 const PRODUCTS = [
-  { id: 'glue', name: 'Colored Hair Bonding Glue', price: 12, options: GLUE_COLORS },
-  { id: 'bond-remover', name: 'Scented Bonding Remover', price: 12 },
-  { id: 'color-remover', name: 'Scented Color Remover', price: 12 },
-  { id: 'thread', name: 'Colorful Hair Sewing Thread', price: 12 },
-  { id: 'conditioner', name: 'Leave-In Conditioner', price: 12 }
+  { id: 'glue', name: 'Colored Hair Bonding Glue', price: 6.99, options: GLUE_COLORS },
+  { id: 'bond-remover', name: 'Bonding Oil Remover', price: 10.49 },
+  { id: 'color-remover', name: 'Bonding Foam Remover', price: 17.99 },
+  { id: 'thread', name: 'Colorful Hair Sewing Thread', price: 3.99 },
+  { id: 'conditioner', name: 'Leave-In Conditioner', price: 8.49 }
 ];
 const ORDER_EMAIL = 'info@chibeautypros.com';
 const METHODS = [

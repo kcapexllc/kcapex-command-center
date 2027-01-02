@@ -29,7 +29,7 @@ const GLUE_COLORS = ['Blue', 'Red', 'Yellow']; // more colors coming soon
 const PRODUCTS = [
   { id: 'glue', name: 'Colored Hair Bonding Glue', price: 6.99, options: GLUE_COLORS },
   { id: 'bond-remover', name: 'Bonding Oil Remover', price: 10.49 },
-  { id: 'color-remover', name: 'Bonding Foam Remover', price: 17.99 },
+  { id: 'color-remover', name: 'Bonding Foam Remover', price: 13.99 },
   { id: 'thread', name: 'Colorful Hair Sewing Thread', price: 3.99 },
   { id: 'conditioner', name: 'Leave-In Conditioner', price: 8.49 }
 ];

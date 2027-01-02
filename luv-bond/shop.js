@@ -3,9 +3,7 @@
 // button works until its account is filled in here.
 const CONFIG = {
   cardLink: '',      // Stripe or Square payment link (cards, Apple Pay, Google Pay)
-  paypal: '',        // PayPal.me name
   cashapp: '',       // Cash App $cashtag, without the $
-  venmo: '',         // Venmo username, without the @
   shipFlat: null,    // flat shipping in dollars, e.g. 6. null = "confirmed by email"
   shipFreeOver: null // free shipping at this subtotal, e.g. 50. null = never
 };
@@ -20,9 +18,7 @@ const PRODUCTS = [
 const ORDER_EMAIL = 'info@chibeautypros.com';
 const METHODS = [
   ['card', 'Card, Apple Pay or Google Pay', CONFIG.cardLink],
-  ['paypal', 'PayPal', CONFIG.paypal],
-  ['cashapp', 'Cash App', CONFIG.cashapp],
-  ['venmo', 'Venmo', CONFIG.venmo]
+  ['cashapp', 'Cash App', CONFIG.cashapp]
 ];
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -127,9 +123,7 @@ function renderCheckout() {
 function payUrl(pay, total, order, email) {
   const t = total.toFixed(2);
   if (pay === 'card') return CONFIG.cardLink + (CONFIG.cardLink.includes('?') ? '&' : '?') + 'client_reference_id=' + order + '&prefilled_email=' + encodeURIComponent(email);
-  if (pay === 'paypal') return 'https://www.paypal.com/paypalme/' + CONFIG.paypal + '/' + t + 'USD';
-  if (pay === 'cashapp') return 'https://cash.app/$' + CONFIG.cashapp + '/' + t;
-  return 'https://venmo.com/' + CONFIG.venmo + '?txn=pay&amount=' + t + '&note=' + encodeURIComponent('Luv Bond order ' + order);
+  return 'https://cash.app/$' + CONFIG.cashapp + '/' + t;
 }
 
 async function placeOrder(e) {
